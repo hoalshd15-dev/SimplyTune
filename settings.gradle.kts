@@ -1,0 +1,30 @@
+@file:Suppress("UnstableApiUsage")
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://repo1.maven.org/maven2") }
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://repo1.maven.org/maven2") }
+        maven { setUrl("https://jitpack.io") }
+    }
+}
+
+rootProject.name = "InnerTune"
+include(":app")
+include(":innertube")
+include(":kugou")
+include(":lrclib")
+include(":material-color-utilities")
+include(":kizzy")
